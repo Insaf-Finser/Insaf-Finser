@@ -1,75 +1,126 @@
+# 🚀 Welcome to My GitHub Universe! 🚀
+
 <div align="center">
-
-<img src="./terminal.svg" alt="Animated terminal introducing Insaf Finser" width="100%"/>
-
-[Portfolio](https://insaffinser.vercel.app) · [LinkedIn](https://www.linkedin.com/in/insaf-finser) · [Email](mailto:insaffinser@gmail.com) · [Instagram](https://www.instagram.com/__insaffinser_/)
-
-### 🎮 Choose your level. Click to open.
-
+  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
+  <br>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00F72D&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;Cyber+Security+Enthusiast;AI+Explorer;Open-Source+Contributor;Coffee+Powered+Coder" alt="Typing SVG" />
 </div>
 
-<details>
-<summary><b>🧠 Level 1: The AI Lab</b></summary>
-<br/>
+---
 
-- [**RelayAI**](https://github.com/Insaf-Finser/relayai): support platform with real-time chat, tickets and RAG (development prototype). `NestJS` `Next.js` `pgvector` `Gemini`
-- [**PromptDesk**](https://github.com/Insaf-Finser/PromptLLM): test prompts and compare pass rates. `Next.js` `Prisma` `Groq`
-- [**Neuro-Ink**](https://github.com/Insaf-Finser/Neuro-Ink): handwriting analysis research prototype, not a diagnostic tool. `React` `Python` `LightGBM`
+## 🔥 Current Obsessions
+- 🛡️ Building next-gen cybersecurity tools
+- 🤖 Creating AI-powered applications
+- 📱 Developing beautiful Flutter apps
+- 🔐 Exploring blockchain and encryption
+- 💻 Web Development
+---
 
-</details>
+## 🛠️ My Tech Arsenal
 
-<details>
-<summary><b>🛠️ Level 2: The Toolsmith’s Forge</b></summary>
-<br/>
+### 🧰 Languages
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 
-- [**error-normalizer**](https://pypi.org/project/error-normalizer/): Python tracebacks as structured data, on PyPI.
-- [**AI Error Detective**](https://github.com/Insaf-Finser/ai-error-detective): proposes fixes, you approve them.
-- [**review-verify**](https://github.com/Insaf-Finser/review-verify): checks what your AI agent says it ran.
-- [**Forge**](https://github.com/Insaf-Finser/forge): text tree in, real folders out.
-- [**ReadMe Generator**](https://read-me-generator-lovat.vercel.app): paste a repo, get a README.
+### 🚀 Frameworks & Libraries
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 
-</details>
+### 🗃️ Databases
+![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
 
-<details>
-<summary><b>📱 Level 3: Mobile and Play</b></summary>
-<br/>
+### 🎨 Design & Tools
+![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
+![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
 
-- [**Transfer**](https://github.com/Insaf-Finser/Transfer-an-Messaging-App): end-to-end encrypted 1:1 chat in Flutter.
-- [**Questora**](https://github.com/Insaf-Finser/Questora---MINI-PROJECT): interactive storytelling game.
-- [**MAZE-GAME**](https://github.com/Insaf-Finser/MAZE-GAME): 3D maze adventure in Unity.
-- [**Air Control**](https://github.com/Insaf-Finser/air-control): control your desktop with hand gestures (in progress).
+---
 
-</details>
+## 📈 GitHub Stats & Metrics
 
-<details>
-<summary><b>🎒 Inventory: my tech stack</b></summary>
-<br/>
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Insaf-Finser&theme=radical" alt="GitHub Streak" width="48%"/>
+  <br>
+</div>
 
-<img src="https://skillicons.dev/icons?i=python,ts,js,dart,react,nextjs,nestjs,nodejs,fastapi,flutter,postgres,mongodb,firebase,prisma,docker,git,figma&perline=9" alt="Python, TypeScript, JavaScript, Dart, React, Next.js, NestJS, Node.js, FastAPI, Flutter, PostgreSQL, MongoDB, Firebase, Prisma, Docker, Git, Figma"/>
+---
 
-**AI:** LangChain · LangGraph · CrewAI · RAG · Gemini · Groq
+##   My Latest Projects
 
-</details>
+### 🎮 Questora - AI Storytelling Game
+![Questora](https://img.shields.io/badge/Questora-AI_Adventure-8A2BE2?style=for-the-badge)
+> An interactive storytelling game powered by AI that creates unique adventures
 
-<details>
-<summary><b>👾 Boss fight: the bug is attacking. What do you do?</b></summary>
-<br/>
+### 🔐 SecureChat - E2E Encrypted Messenger
+![SecureChat](https://img.shields.io/badge/SecureChat-Encrypted_Messaging-00BFFF?style=for-the-badge)
+> Military-grade encrypted messaging platform with self-destructing messages
 
-<details><summary>🔁 Restart and hope</summary><br/>💀 The bug survives. It was in your code all along. Try again.</details>
+### 🤖 AutoBot - Smart Automation Framework
+![AutoBot](https://img.shields.io/badge/AutoBot-Smart_Automation-FF8C00?style=for-the-badge)
+> AI-powered automation tool that learns and adapts to your workflow
 
-<details><summary>🔍 Read the traceback</summary><br/>🏆 Critical hit! You win. Claim your reward: <a href="mailto:insaffinser@gmail.com">hire the developer</a>.</details>
+---
 
-<details><summary>☕ Drink coffee first</summary><br/>⚡ +10 focus. The bug is still there. Choose again.</details>
+## 🌐 Let's Connect!
 
-</details>
+<div align="center">
+  <a href="https://www.linkedin.com/in/insaf-finser">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.instagram.com/__insaffinser_/">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
+  </a>
+  <a href="mailto:insaffinser@gmail.com">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</div>
+
+---
+
+## 🐍 My Contribution Graph
+
+```python
+def coding_journey():
+    while True:
+        code = learn()
+        build = create()
+        if bug_found:
+            debug()
+        else:
+            deploy()
+        contribute_to_open_source()
+        drink_coffee()
+```
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Insaf-Finser/Insaf-Finser/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Insaf-Finser/Insaf-Finser/output/github-snake.svg">
+  <img alt="github-snake" src="https://raw.githubusercontent.com/Insaf-Finser/Insaf-Finser/output/github-snake.svg">
+</picture>
 
 ---
 
 <div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Insaf-Finser/Insaf-Finser/output/github-snake-dark.svg">
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Insaf-Finser/Insaf-Finser/output/github-snake.svg">
-</picture>
-
+  <img src="https://komarev.com/ghpvc/?username=Insaf-Finser&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
+  
 </div>
+
+<div align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote"/>
+</div>
+
+---
+<details>
+  <summary>Language Statistics ...</summary><br/>
+  <img src="https://wakatime.com/share/@Insaffinser/d374281d-3e01-4424-90cd-2c84ad983340.svg" alt="WakaTime Language Stats"/>
+</details>
+
+---
+
+⭐️ From [Insaf-Finser](https://github.com/Insaf-Finser) with ❤️
