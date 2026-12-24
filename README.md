@@ -1,126 +1,60 @@
-# 🚀 Welcome to My GitHub Universe! 🚀
-
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-  <br>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&duration=3000&pause=1000&color=00F72D&center=true&vCenter=true&width=435&lines=Full-Stack+Developer;Cyber+Security+Enthusiast;AI+Explorer;Open-Source+Contributor;Coffee+Powered+Coder" alt="Typing SVG" />
-</div>
 
----
+<img src="./assets/terminal.svg" width="100%" alt="terminal"/>
 
-## 🔥 Current Obsessions
-- 🛡️ Building next-gen cybersecurity tools
-- 🤖 Creating AI-powered applications
-- 📱 Developing beautiful Flutter apps
-- 🔐 Exploring blockchain and encryption
-- 💻 Web Development
----
+[`■ portfolio`](https://insaffinser.vercel.app) &nbsp; [`■ linkedin`](https://www.linkedin.com/in/insaf-finser) &nbsp; [`■ email`](mailto:insaffinser@gmail.com) &nbsp; [`■ instagram`](https://www.instagram.com/__insaffinser_/) &nbsp; [`■ all repositories`](https://github.com/Insaf-Finser?tab=repositories)
 
-## 🛠️ My Tech Arsenal
+<img src="./assets/h1.svg" width="100%" alt="h1"/>
+<a href="https://github.com/Insaf-Finser/relayai"><img src="./assets/repo1.svg" width="49%" alt="relayai"/></a> <a href="https://github.com/Insaf-Finser/PromptLLM"><img src="./assets/repo2.svg" width="49%" alt="PromptLLM"/></a>
+<a href="https://github.com/Insaf-Finser/Neuro-Ink"><img src="./assets/repo3.svg" width="49%" alt="Neuro-Ink"/></a> <a href="https://github.com/Insaf-Finser/error-normalizer"><img src="./assets/repo4.svg" width="49%" alt="error-normalizer"/></a>
+<a href="https://github.com/Insaf-Finser/Transfer-an-Messaging-App"><img src="./assets/repo5.svg" width="49%" alt="Transfer-an-Messaging-App"/></a> <a href="https://github.com/Insaf-Finser/ReadMe-Generator"><img src="./assets/repo6.svg" width="49%" alt="ReadMe-Generator"/></a>
 
-### 🧰 Languages
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Dart](https://img.shields.io/badge/dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-
-### 🚀 Frameworks & Libraries
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-
-### 🗃️ Databases
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase)
-
-### 🎨 Design & Tools
-![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Adobe XD](https://img.shields.io/badge/Adobe%20XD-470137?style=for-the-badge&logo=Adobe%20XD&logoColor=#FF61F6)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
----
-
-## 📈 GitHub Stats & Metrics
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Insaf-Finser&theme=radical" alt="GitHub Streak" width="48%"/>
-  <br>
-</div>
-
----
-
-##   My Latest Projects
-
-### 🎮 Questora - AI Storytelling Game
-![Questora](https://img.shields.io/badge/Questora-AI_Adventure-8A2BE2?style=for-the-badge)
-> An interactive storytelling game powered by AI that creates unique adventures
-
-### 🔐 SecureChat - E2E Encrypted Messenger
-![SecureChat](https://img.shields.io/badge/SecureChat-Encrypted_Messaging-00BFFF?style=for-the-badge)
-> Military-grade encrypted messaging platform with self-destructing messages
-
-### 🤖 AutoBot - Smart Automation Framework
-![AutoBot](https://img.shields.io/badge/AutoBot-Smart_Automation-FF8C00?style=for-the-badge)
-> AI-powered automation tool that learns and adapts to your workflow
-
----
-
-## 🌐 Let's Connect!
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/insaf-finser">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="https://www.instagram.com/__insaffinser_/">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-  <a href="mailto:insaffinser@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</div>
-
----
-
-## 🐍 My Contribution Graph
-
-```python
-def coding_journey():
-    while True:
-        code = learn()
-        build = create()
-        if bug_found:
-            debug()
-        else:
-            deploy()
-        contribute_to_open_source()
-        drink_coffee()
-```
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Insaf-Finser/Insaf-Finser/output/github-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Insaf-Finser/Insaf-Finser/output/github-snake.svg">
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Insaf-Finser/Insaf-Finser/output/github-snake.svg">
-</picture>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Insaf-Finser&label=Profile%20views&color=0e75b6&style=flat" alt="Profile Views" />
-  
-</div>
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote"/>
-</div>
-
----
 <details>
-  <summary>Language Statistics ...</summary><br/>
-  <img src="https://wakatime.com/share/@Insaffinser/d374281d-3e01-4424-90cd-2c84ad983340.svg" alt="WakaTime Language Stats"/>
+<summary><code>$ cat relayai.md</code></summary>
+<p>Real-time chat, a ticket workflow and AI reply suggestions grounded in a knowledge base.<br/><a href="https://github.com/Insaf-Finser/relayai">view source →</a></p>
+</details>
+<details>
+<summary><code>$ cat PromptLLM.md</code></summary>
+<p>Run the same test cases against different prompts and see how behaviour changes.<br/><a href="https://github.com/Insaf-Finser/PromptLLM">view source →</a></p>
+</details>
+<details>
+<summary><code>$ cat Neuro-Ink.md</code></summary>
+<p>Uses purpose-built models, not LLMs, on handwriting dynamics.<br/><a href="https://github.com/Insaf-Finser/Neuro-Ink">view source →</a></p>
+</details>
+<details>
+<summary><code>$ cat error-normalizer.md</code></summary>
+<p>Published on PyPI: pip install error-normalizer<br/><a href="https://github.com/Insaf-Finser/error-normalizer">view source →</a></p>
+</details>
+<details>
+<summary><code>$ cat Transfer-an-Messaging-App.md</code></summary>
+<p>One-to-one messages are encrypted with RSA and AES-GCM.<br/><a href="https://github.com/Insaf-Finser/Transfer-an-Messaging-App">view source →</a></p>
+</details>
+<details>
+<summary><code>$ cat ReadMe-Generator.md</code></summary>
+<p>Paste a repository, get a draft README with a live preview.<br/><a href="https://github.com/Insaf-Finser/ReadMe-Generator">view source →</a></p>
 </details>
 
----
+<img src="./assets/h2.svg" width="100%" alt="h2"/>
+<img src="./assets/activity.svg" width="100%" alt="activity"/>
 
-⭐️ From [Insaf-Finser](https://github.com/Insaf-Finser) with ❤️
+<img src="./assets/h3.svg" width="100%" alt="h3"/>
+<img src="./assets/languages.svg" width="100%" alt="languages"/>
+
+<details>
+<summary><code>$ cat obsessions.txt</code></summary>
+<p>🤖 AI-powered applications<br/>📱 Flutter apps<br/>🛡️ Cybersecurity and encryption<br/>💻 Web development</p>
+</details>
+
+<details>
+<summary><code>$ ls ./stack</code></summary>
+<p><img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/> <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/> <img src="https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/MongoDB-4ea94b?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/> <img src="https://img.shields.io/badge/Firebase-039BE5?style=flat-square&logo=firebase&logoColor=white" alt="Firebase"/> <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma"/> <img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white" alt="Git"/></p>
+</details>
+
+<details>
+<summary><code>$ wakatime --stats</code></summary>
+<p><img src="https://wakatime.com/share/@Insaffinser/d374281d-3e01-4424-90cd-2c84ad983340.svg" alt="WakaTime language stats"/></p>
+</details>
+
+<img src="https://komarev.com/ghpvc/?username=Insaf-Finser&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
+
+</div>
