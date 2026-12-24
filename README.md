@@ -2,7 +2,7 @@
 
 <img src="./assets/terminal.svg" width="100%" alt="terminal"/>
 
-[`■ portfolio`](https://insaffinser.vercel.app) &nbsp; [`■ linkedin`](https://www.linkedin.com/in/insaf-finser) &nbsp; [`■ email`](mailto:insaffinser@gmail.com) &nbsp; [`■ instagram`](https://www.instagram.com/__insaffinser_/) &nbsp; [`■ all repositories`](https://github.com/Insaf-Finser?tab=repositories)
+<a href="https://insaffinser.vercel.app"><img src="./assets/btn-portfolio.svg" width="160" alt="portfolio"/></a> <a href="https://www.linkedin.com/in/insaf-finser"><img src="./assets/btn-linkedin.svg" width="160" alt="linkedin"/></a> <a href="mailto:insaffinser@gmail.com"><img src="./assets/btn-email.svg" width="160" alt="email"/></a> <a href="https://www.instagram.com/__insaffinser_/"><img src="./assets/btn-instagram.svg" width="160" alt="instagram"/></a> <a href="https://github.com/Insaf-Finser?tab=repositories"><img src="./assets/btn-all repos.svg" width="160" alt="all repos"/></a>
 
 <img src="./assets/h1.svg" width="100%" alt="h1"/>
 <a href="https://github.com/Insaf-Finser/relayai"><img src="./assets/repo1.svg" width="49%" alt="relayai"/></a> <a href="https://github.com/Insaf-Finser/PromptLLM"><img src="./assets/repo2.svg" width="49%" alt="PromptLLM"/></a>
@@ -10,28 +10,28 @@
 <a href="https://github.com/Insaf-Finser/Transfer-an-Messaging-App"><img src="./assets/repo5.svg" width="49%" alt="Transfer-an-Messaging-App"/></a> <a href="https://github.com/Insaf-Finser/ReadMe-Generator"><img src="./assets/repo6.svg" width="49%" alt="ReadMe-Generator"/></a>
 
 <details>
-<summary><code>$ cat relayai.md</code></summary>
-<p>Real-time chat, a ticket workflow and AI reply suggestions grounded in a knowledge base.<br/><a href="https://github.com/Insaf-Finser/relayai">view source →</a></p>
+<summary><picture><img src="./assets/cmd-p1.svg" width="90%" alt="cat relayai.md"/></picture></summary>
+<p><picture><img src="./assets/out-p1.svg" width="95%" alt="Real-time chat, a ticket workflow and AI reply suggestions grounded in a knowledge base. stack: NestJS · Next.js · pgvector"/></picture><br/><a href="https://github.com/Insaf-Finser/relayai"><img src="./assets/src1.svg" width="160" alt="view source"/></a></p>
 </details>
 <details>
-<summary><code>$ cat PromptLLM.md</code></summary>
-<p>Run the same test cases against different prompts and see how behaviour changes.<br/><a href="https://github.com/Insaf-Finser/PromptLLM">view source →</a></p>
+<summary><picture><img src="./assets/cmd-p2.svg" width="90%" alt="cat PromptLLM.md"/></picture></summary>
+<p><picture><img src="./assets/out-p2.svg" width="95%" alt="Run the same test cases against different prompts and see how behaviour changes. stack: Next.js · Prisma · Groq"/></picture><br/><a href="https://github.com/Insaf-Finser/PromptLLM"><img src="./assets/src2.svg" width="160" alt="view source"/></a></p>
 </details>
 <details>
-<summary><code>$ cat Neuro-Ink.md</code></summary>
-<p>Uses purpose-built models, not LLMs, on handwriting dynamics.<br/><a href="https://github.com/Insaf-Finser/Neuro-Ink">view source →</a></p>
+<summary><picture><img src="./assets/cmd-p3.svg" width="90%" alt="cat Neuro-Ink.md"/></picture></summary>
+<p><picture><img src="./assets/out-p3.svg" width="95%" alt="Uses purpose-built models, not LLMs, on handwriting dynamics. stack: React · Python · LightGBM"/></picture><br/><a href="https://github.com/Insaf-Finser/Neuro-Ink"><img src="./assets/src3.svg" width="160" alt="view source"/></a></p>
 </details>
 <details>
-<summary><code>$ cat error-normalizer.md</code></summary>
-<p>Published on PyPI: pip install error-normalizer<br/><a href="https://github.com/Insaf-Finser/error-normalizer">view source →</a></p>
+<summary><picture><img src="./assets/cmd-p4.svg" width="90%" alt="cat error-normalizer.md"/></picture></summary>
+<p><picture><img src="./assets/out-p4.svg" width="95%" alt="Published on PyPI: pip install error-normalizer stack: Python · PyPI"/></picture><br/><a href="https://github.com/Insaf-Finser/error-normalizer"><img src="./assets/src4.svg" width="160" alt="view source"/></a></p>
 </details>
 <details>
-<summary><code>$ cat Transfer-an-Messaging-App.md</code></summary>
-<p>One-to-one messages are encrypted with RSA and AES-GCM.<br/><a href="https://github.com/Insaf-Finser/Transfer-an-Messaging-App">view source →</a></p>
+<summary><picture><img src="./assets/cmd-p5.svg" width="90%" alt="cat Transfer-an-Messaging-App.md"/></picture></summary>
+<p><picture><img src="./assets/out-p5.svg" width="95%" alt="One-to-one messages are encrypted with RSA and AES-GCM. stack: Flutter · Firebase · RSA + AES-GCM"/></picture><br/><a href="https://github.com/Insaf-Finser/Transfer-an-Messaging-App"><img src="./assets/src5.svg" width="160" alt="view source"/></a></p>
 </details>
 <details>
-<summary><code>$ cat ReadMe-Generator.md</code></summary>
-<p>Paste a repository, get a draft README with a live preview.<br/><a href="https://github.com/Insaf-Finser/ReadMe-Generator">view source →</a></p>
+<summary><picture><img src="./assets/cmd-p6.svg" width="90%" alt="cat ReadMe-Generator.md"/></picture></summary>
+<p><picture><img src="./assets/out-p6.svg" width="95%" alt="Paste a repository, get a draft README with a live preview. stack: TypeScript · React"/></picture><br/><a href="https://github.com/Insaf-Finser/ReadMe-Generator"><img src="./assets/src6.svg" width="160" alt="view source"/></a></p>
 </details>
 
 <img src="./assets/h2.svg" width="100%" alt="h2"/>
@@ -41,18 +41,16 @@
 <img src="./assets/languages.svg" width="100%" alt="languages"/>
 
 <details>
-<summary><code>$ cat obsessions.txt</code></summary>
-<p>🤖 AI-powered applications<br/>📱 Flutter apps<br/>🛡️ Cybersecurity and encryption<br/>💻 Web development</p>
+<summary><picture><img src="./assets/cmd-obsessions.svg" width="90%" alt="cat obsessions.txt"/></picture></summary>
+<p><picture><img src="./assets/out-obsessions.svg" width="95%" alt="AI-powered applications Flutter apps Cybersecurity and encryption Web development"/></picture></p>
 </details>
-
 <details>
-<summary><code>$ ls ./stack</code></summary>
-<p><img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/> <img src="https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/> <img src="https://img.shields.io/badge/React-20232a?style=flat-square&logo=react&logoColor=white" alt="React"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS"/> <img src="https://img.shields.io/badge/Node.js-6DA55F?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/> <img src="https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/> <img src="https://img.shields.io/badge/MongoDB-4ea94b?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB"/> <img src="https://img.shields.io/badge/Firebase-039BE5?style=flat-square&logo=firebase&logoColor=white" alt="Firebase"/> <img src="https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white" alt="Figma"/> <img src="https://img.shields.io/badge/Git-F05033?style=flat-square&logo=git&logoColor=white" alt="Git"/></p>
+<summary><picture><img src="./assets/cmd-stack.svg" width="90%" alt="ls ./stack"/></picture></summary>
+<p><picture><img src="./assets/out-stack.svg" width="95%" alt="languages/   Python  TypeScript  JavaScript  Dart web/         React  Next.js  NestJS  Node.js  FastAPI mobile/      Flutter data/        PostgreSQL  MongoDB  Firebase tools/       Git  Figma"/></picture></p>
 </details>
-
 <details>
-<summary><code>$ wakatime --stats</code></summary>
-<p><img src="https://wakatime.com/share/@Insaffinser/d374281d-3e01-4424-90cd-2c84ad983340.svg" alt="WakaTime language stats"/></p>
+<summary><picture><img src="./assets/cmd-waka.svg" width="90%" alt="wakatime --stats"/></picture></summary>
+<p><picture><img src="./assets/out-waka.svg" width="95%" alt="coding time by language:"/></picture><br/><img src="https://wakatime.com/share/@Insaffinser/d374281d-3e01-4424-90cd-2c84ad983340.svg" width="95%" alt="WakaTime stats"/></p>
 </details>
 
 <img src="https://komarev.com/ghpvc/?username=Insaf-Finser&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
