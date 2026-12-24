@@ -129,7 +129,7 @@ def build(u):
         for j, line in enumerate(textwrap.wrap(about, 50)[:3]):
             b += t(16, 62 + j * 19, ("> " if j == 0 else "  ") + line)
         b += t(16, 101, stack, "c") + t(16, 128, f"★ {r['stargazerCount']}  ·  pushed {r['pushedAt'][:10]}", "d") + t(406, 128, "open →", "g", 'text-anchor="end"')
-        svg(f"repo{i+1}", 138, b + scan(420, 138), name)
+        svg(f"repo{i+1}", 138, b, name)
 
     cells = []
     for x, w in enumerate(weeks[-53:]):
@@ -169,7 +169,7 @@ def build(u):
     for i, (n, s) in enumerate(top):
         y = 30 + i * 27
         b += t(24, y, n) + f'<rect x="160" y="{y-10}" width="600" height="10" rx="5" fill="#13211f"/><rect x="160" y="{y-10}" width="{600*s/total:.0f}" height="10" rx="5" fill="{["#3b82f6","#facc15","#34d399","#a78bfa","#22d3ee"][i]}"/>' + t(826, y, f"{s/total:.0%}", "d", 'text-anchor="end"')
-    svg("languages", 160, b + scan(850, 160), "Most used languages")
+    svg("languages", 160, b, "Most used languages")
 
     cards = [f'<a href="{by_name[p[0]]["url"]}"><img src="./assets/repo{i+1}.svg" width="49%" alt="{p[0]}"/></a>' for i, p in enumerate(shown)]
     grid = "\n".join(" ".join(cards[i:i+2]) for i in range(0, len(cards), 2))
@@ -191,7 +191,7 @@ def build(u):
         for i, (key, value) in enumerate(rows):
             y = 60 + i * 26
             b += f'<circle cx="24" cy="{y-4}" r="4" fill="{color}"/>' + t(38, y, key, "b") + t(230, y, value)
-        svg(name, h, b + scan(850, h), title)
+        svg(name, h, b, title)
         return f'<img src="./assets/{name}.svg" width="100%" alt="{title}"/>'
 
     extras = "\n".join([
