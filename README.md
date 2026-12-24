@@ -10,7 +10,7 @@
 <a href="https://github.com/Insaf-Finser/Transfer-an-Messaging-App"><img src="./assets/repo5.svg" width="49%" alt="Transfer-an-Messaging-App"/></a> <a href="https://github.com/Insaf-Finser/ReadMe-Generator"><img src="./assets/repo6.svg" width="49%" alt="ReadMe-Generator"/></a>
 
 <details>
-<summary><picture><img src="./assets/cmd.svg" width="95%" alt="Read the project notes"/></picture></summary>
+<summary><picture><img src="./assets/cmd.svg" width="95%" alt="cat projects.md"/></picture></summary>
 <picture><img src="./assets/projects.svg" width="100%" alt="Project details"/></picture>
 </details>
 
@@ -20,10 +20,10 @@
 <img src="./assets/h3.svg" width="100%" alt="h3"/>
 <img src="./assets/languages.svg" width="100%" alt="languages"/>
 
-<img src="./assets/journey.svg" width="100%" alt="04 · Experience and education"/>
-<img src="./assets/certs.svg" width="100%" alt="05 · Certifications"/>
-<img src="./assets/stack.svg" width="100%" alt="06 · Toolbox"/>
-<img src="./assets/tools.svg" width="100%" alt="07 · Side builds and obsessions"/>
+<img src="./assets/journey.svg" width="100%" alt="[04]  EXPERIENCE AND EDUCATION"/>
+<img src="./assets/certs.svg" width="100%" alt="[05]  CERTIFICATIONS"/>
+<img src="./assets/stack.svg" width="100%" alt="[06]  TECH STACK"/>
+<img src="./assets/tools.svg" width="100%" alt="[07]  MORE BUILDS AND CURRENT OBSESSIONS"/>
 <a href="https://github.com/Insaf-Finser/air-control"><img src="./assets/go-air-control.svg" width="160" alt="air-control"/></a> <a href="https://github.com/Insaf-Finser/ai-error-detective"><img src="./assets/go-ai-error-detective.svg" width="160" alt="ai-error-detective"/></a> <a href="https://github.com/Insaf-Finser/review-verify"><img src="./assets/go-review-verify.svg" width="160" alt="review-verify"/></a> <a href="https://github.com/Insaf-Finser/forge"><img src="./assets/go-forge.svg" width="160" alt="forge"/></a>
 <img src="https://wakatime.com/share/@Insaffinser/d374281d-3e01-4424-90cd-2c84ad983340.svg" width="80%" alt="WakaTime stats"/>
 
