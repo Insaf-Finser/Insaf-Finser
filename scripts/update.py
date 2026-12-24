@@ -103,7 +103,7 @@ def build(u):
     b += box(14, 40, 270, 268) + t(26, 60, "[pane 0: identity]", "d")
     b += box(54, 74, 190, 160, "none", "#34d399", 2) + f'<image x="84" y="89" width="130" height="130" href="{avatar_data(u["avatarUrl"])}"/>'
     b += t(30, 266, "$ whoami", "g") + t(30, 290, "Insaf Finser", "b") + '<rect class="k" x="126" y="279" width="8" height="14" fill="#34d399"/>'
-    b += box(294, 40, 542, 268) + t(308, 60, "[pane 1: neofetch --github]", "d") + t(308, 84, "insaf@github.com", "c b")
+    b += box(294, 40, 542, 268) + t(308, 60, "[pane 1: neofetch --github]", "d") + t(308, 84, USER + "@github", "c b")
     rows = [("role", "Software Engineer · AI · Full Stack · Mobile"), ("status", "Open to work, available now"),
             ("location", u["location"] or "UAE"), ("stack", " · ".join(n for n, _ in top)),
             ("repos", f"{u['repositories']['totalCount']} public · ★ {stars} stars"),
@@ -136,32 +136,33 @@ def build(u):
         for d in w:
             y = (dt.date.fromisoformat(d["date"]).weekday() + 1) % 7
             cells.append((30 + x * 15, 36 + y * 15, d["contributionCount"]))
-    active = [c for c in cells if c[2]]
-    targets = active[::max(1, len(active) // 24)][:24]
-    T, n = 20, max(1, len(targets))
-    def anim(attr, pairs, mode="discrete"):
+    cols = sorted({x for x, _, c in cells if c})
+    n = max(1, len(cols))
+    T = round(n * 0.5 + 3, 1)
+    hit = {x: 0.03 + 0.87 * i / n for i, x in enumerate(cols)}
+    def anim(attr, pairs):
         return (f'<animate attributeName="{attr}" values="{";".join(str(v) for _, v in pairs)}" '
-                f'keyTimes="{";".join(f"{k:.4f}" for k, _ in pairs)}" calcMode="{mode}" dur="{T}s" repeatCount="indefinite"/>')
-    b = box(0, 0, 850, 204, "#070d0f") + dots(18, 17) + t(70, 21, "[space shooter]  your commits are the targets", "d")
-    shots, path = "", [(0, "30 0")]
-    hit = {(c[0], c[1]): 0.05 + 0.85 * i / n for i, c in enumerate(targets)}
+                f'keyTimes="{";".join(f"{k:.4f}" for k, _ in pairs)}" calcMode="discrete" dur="{T}s" repeatCount="indefinite"/>')
+    b = box(0, 0, 850, 204, "#070d0f") + dots(18, 17) + t(70, 21, "[space shooter]  clearing your year, week by week", "d")
     for x, y, c in cells:
         col = "#13211f" if not c else "#0e4d3a" if c < 3 else "#14795a" if c < 6 else "#22b585" if c < 10 else "#a7f3d0"
-        k = hit.get((x, y))
-        fx = anim("fill", [(0, col), (k, "#fbbf24"), (k + 0.012, "#13211f"), (0.97, col)]) if k else ""
+        k = hit.get(x) if c else None
+        fx = anim("fill", [(0, col), (k, "#fbbf24"), (k + 0.008, "#13211f"), (0.97, col)]) if k else ""
         b += f'<rect x="{x}" y="{y}" width="11" height="11" rx="2" fill="{col}">{fx}</rect>'
-    for i, (x, y, c) in enumerate(targets):
-        k = hit[(x, y)]
-        path += [(k - 0.012, f"{x+5} 0"), (k, f"{x+5} 0")]
-        shots += f'<rect x="{x+4}" y="{y+11}" width="3" height="{154-y}" fill="#fbbf24" opacity="0">{anim("opacity", [(0,0),(k-0.008,1),(k+0.004,0)])}</rect>'
-        end = 0.05 + 0.85 * (i + 1) / n if i + 1 < n else 0.97
-        shots += f'<text x="820" y="190" text-anchor="end" class="g b" opacity="0">SCORE {sum(t_[2] for t_ in targets[:i+1])}{anim("opacity", [(0,0),(k,1),(end,0)])}</text>'
+    path, score = [(0, "30 0")], 0
+    for i, x in enumerate(cols):
+        k = hit[x]
+        score += sum(c for cx, _, c in cells if cx == x)
+        end = hit[cols[i + 1]] if i + 1 < len(cols) else 0.97
+        path += [(k - 0.004, f"{x+5} 0"), (k + 0.004, f"{x+5} 0")]
+        b += f'<rect x="{x+4}" y="36" width="3" height="114" fill="#fbbf24" opacity="0">{anim("opacity", [(0,0),(k-0.003,1),(k+0.004,0)])}</rect>'
+        b += f'<text x="820" y="190" text-anchor="end" class="g b" opacity="0">CLEARED {score}{anim("opacity", [(0,0),(k,1),(end,0)])}</text>'
     path.append((1, "30 0"))
-    b += shots + ('<g transform="translate(30 0)"><animateTransform attributeName="transform" type="translate" calcMode="linear" '
-                  f'values="{";".join(v for _, v in path)}" keyTimes="{";".join(f"{k:.4f}" for k, _ in path)}" dur="{T}s" repeatCount="indefinite"/>'
-                  '<path d="M-12 168L0 150L12 168L0 162Z" fill="#34d399"/></g>')
+    b += ('<g transform="translate(30 0)"><animateTransform attributeName="transform" type="translate" calcMode="linear" '
+          f'values="{";".join(v for _, v in path)}" keyTimes="{";".join(f"{k:.4f}" for k, _ in path)}" dur="{T}s" repeatCount="indefinite"/>'
+          '<path d="M-12 168L0 150L12 168L0 162Z" fill="#34d399"/></g>')
     b += t(30, 190, f"{cal['totalContributions']} contributions in the last year · streak {cur}d · best {best}d", "d")
-    svg("activity", 204, b + scan(850, 204), "Space shooter over the contribution graph")
+    svg("activity", 204, b + scan(850, 204), "Space shooter clearing the contribution graph")
 
     top = sorted(sizes.items(), key=lambda x: -x[1])[:5]
     b = box(0, 0, 850, 160, "#070d0f")
@@ -172,14 +173,46 @@ def build(u):
 
     cards = [f'<a href="{by_name[p[0]]["url"]}"><img src="./assets/repo{i+1}.svg" width="49%" alt="{p[0]}"/></a>' for i, p in enumerate(shown)]
     grid = "\n".join(" ".join(cards[i:i+2]) for i in range(0, len(cards), 2))
-    more = "\n".join(drawer(f"p{i+1}", f"cat {p[0]}.md", p[1], textwrap.wrap(p[4], 80) + ["stack: " + p[3]],
-                            f'<br/><a href="{by_name[p[0]]["url"]}">{button(f"src{i+1}", "view source", p[1])}</a>') for i, p in enumerate(shown))
+    bar = box(1, 1, 848, 62, "#0c1416", "#34d399", 10) + dots(20, 32) + t(80, 28, "$ cat projects.md", "g b") + t(80, 48, f"deep dive into all {len(shown)} featured builds", "d")
+    bar += box(716, 18, 116, 28, "#34d399", "#34d399", 14) + '<text x="774" y="37" text-anchor="middle" style="fill:#04110c;font-weight:bold">OPEN ▾</text>'
+    svg("cmd", 64, bar, "Open project details")
+    h = 50 + len(shown) * 82
+    b = box(1, 1, 848, h - 2, "#070d0f") + dots(20, 20) + t(80, 25, "~/projects.md", "d")
+    for i, (name, color, about, stack, detail) in enumerate(shown):
+        y = 46 + i * 82
+        b += box(14, y, 822, 72) + f'<rect x="14" y="{y}" width="5" height="72" fill="{color}"/>'
+        b += t(34, y + 23, "## " + name, "b", f'style="fill:{color}"') + t(34, y + 43, textwrap.shorten(detail, 96)) + t(34, y + 62, stack, "d")
+    svg("projects", h, b, "Project details")
+    more = f'<details>\n<summary><picture><img src="./assets/cmd.svg" width="95%" alt="cat projects.md"/></picture></summary>\n<picture><img src="./assets/projects.svg" width="100%" alt="Project details"/></picture>\n</details>'
+
+    def panel(name, title, color, rows):
+        h = 52 + len(rows) * 26
+        b = box(1, 1, 848, h - 2, "#070d0f") + f'<rect x="1" y="1" width="848" height="34" rx="8" fill="#0c1416"/>' + t(18, 23, title, "b", f'style="fill:{color}"')
+        for i, (key, value) in enumerate(rows):
+            y = 60 + i * 26
+            b += f'<circle cx="24" cy="{y-4}" r="4" fill="{color}"/>' + t(38, y, key, "b") + t(230, y, value)
+        svg(name, h, b + scan(850, h), title)
+        return f'<img src="./assets/{name}.svg" width="100%" alt="{title}"/>'
+
     extras = "\n".join([
-        drawer("obsessions", "cat obsessions.txt", "#f472b6", ["AI-powered applications", "Flutter apps", "Cybersecurity and encryption", "Web development"]),
-        drawer("stack", "ls ./stack", "#38bdf8", ["languages/   Python  TypeScript  JavaScript  Dart", "web/         React  Next.js  NestJS  Node.js  FastAPI", "mobile/      Flutter",
-                                             "data/        PostgreSQL  MongoDB  Firebase", "tools/       Git  Figma"]),
-        drawer("waka", "wakatime --stats", "#fbbf24", ["coding time by language:"],
-               '<br/><img src="https://wakatime.com/share/@Insaffinser/d374281d-3e01-4424-90cd-2c84ad983340.svg" width="95%" alt="WakaTime stats"/>'),
+        panel("journey", "[04]  EXPERIENCE AND EDUCATION", "#34d399", [
+            ("Jul 2025", "Flutter Developer Intern, Pragament Tech Solutions"),
+            ("2022 - 2026", "B.Tech CSE, Amal Jyothi College of Engineering · CGPA 8.85"),
+            ("GATE", "Qualified")]),
+        panel("certs", "[05]  CERTIFICATIONS", "#fbbf24", [
+            ("Oracle", "OCI 2025 Generative AI Professional"), ("Oracle", "OCI 2025 Data Science Professional"),
+            ("Oracle", "AI Vector Search Professional"), ("Oracle", "OCI 2025 AI Foundations Associate"),
+            ("NPTEL", "DBMS (Elite) · also Machine Learning and Ethical Hacking")]),
+        panel("stack", "[06]  TECH STACK", "#38bdf8", [
+            ("languages", "Python · TypeScript · JavaScript · Dart"), ("ai", "LangChain · LangGraph · CrewAI · RAG"),
+            ("web", "React · Next.js · NestJS · Node.js · FastAPI"), ("mobile", "Flutter"),
+            ("data + tools", "PostgreSQL · MongoDB · Firebase · Docker · Git · Figma")]),
+        panel("tools", "[07]  MORE BUILDS AND CURRENT OBSESSIONS", "#f472b6", [
+            ("air-control", "desktop control with hand gestures (in progress)"), ("ai-error-detective", "explains Python errors, you approve the fix"),
+            ("review-verify", "checks what an AI coding agent says it ran"), ("forge", "text tree in, real folders out"),
+            ("obsessed with", "AI apps · Flutter · cybersecurity · web")]),
+        " ".join(f'<a href="https://github.com/{USER}/{n}">{button("go-" + n, n, c)}</a>' for n, c in [("air-control", "#34d399"), ("ai-error-detective", "#38bdf8"), ("review-verify", "#fbbf24"), ("forge", "#f472b6")]),
+        '<img src="https://wakatime.com/share/@Insaffinser/d374281d-3e01-4424-90cd-2c84ad983340.svg" width="80%" alt="WakaTime stats"/>',
     ])
     links = " ".join(f'<a href="{url}">{button("btn-" + label, label, color)}</a>' for label, url, color in [
         ("portfolio", "https://insaffinser.vercel.app", "#34d399"), ("linkedin", "https://www.linkedin.com/in/insaf-finser", "#38bdf8"),
