@@ -64,26 +64,24 @@ def avatar_data(url):
     with urllib.request.urlopen(url + ("&" if "?" in url else "?") + "s=200", timeout=30) as r:
         return f'data:{r.headers.get_content_type()};base64,' + base64.b64encode(r.read()).decode()
 
-# Carried over from the previous README
-def badge(label, color, logo):
-    return f'<img src="https://img.shields.io/badge/{label}-{color}?style=flat-square&logo={logo}&logoColor=white" alt="{label}"/>'
+def card(name, w, h, body, label):
+    Path("assets").mkdir(exist_ok=True)
+    Path(f"assets/{name}.svg").write_text(
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="{html.escape(label)}">'
+        '<style>text{font-family:Consolas,Menlo,monospace;font-size:14px;fill:#c9d8d3;white-space:pre}.g{fill:#34d399}.c{fill:#38bdf8}.d{fill:#64807a}.b{font-weight:bold}</style>'
+        f'{body}</svg>', encoding="utf-8")
 
-EXTRAS = """<details>
-<summary><code>$ cat obsessions.txt</code></summary>
-<p>🤖 AI-powered applications<br/>📱 Flutter apps<br/>🛡️ Cybersecurity and encryption<br/>💻 Web development</p>
-</details>
+def button(name, label, color):
+    card(name, 190, 40, box(1, 1, 188, 38, "#0c1416", color) + f'<rect x="14" y="16" width="8" height="8" fill="{color}"/>' + t(32, 25, label, "b"), label)
+    return f'<img src="./assets/{name}.svg" width="160" alt="{label}"/>'
 
-<details>
-<summary><code>$ ls ./stack</code></summary>
-<p>""" + " ".join(badge(*b) for b in [("Python","3670A0","python"),("TypeScript","007ACC","typescript"),("JavaScript","323330","javascript"),("Dart","0175C2","dart"),("React","20232a","react"),("Next.js","000000","nextdotjs"),("NestJS","E0234E","nestjs"),("Node.js","6DA55F","nodedotjs"),("FastAPI","005571","fastapi"),("Flutter","02569B","flutter"),("PostgreSQL","4169E1","postgresql"),("MongoDB","4ea94b","mongodb"),("Firebase","039BE5","firebase"),("Figma","F24E1E","figma"),("Git","F05033","git")]) + """</p>
-</details>
-
-<details>
-<summary><code>$ wakatime --stats</code></summary>
-<p><img src="https://wakatime.com/share/@Insaffinser/d374281d-3e01-4424-90cd-2c84ad983340.svg" alt="WakaTime language stats"/></p>
-</details>
-
-<img src="https://komarev.com/ghpvc/?username=Insaf-Finser&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>"""
+def drawer(key, command, color, lines, after=""):
+    """A clickable command bar that opens a terminal panel."""
+    card(f"cmd-{key}", 800, 40, box(1, 1, 798, 38, "#0c1416", "#1f3a36") + f'<rect x="1" y="1" width="4" height="38" fill="{color}"/>' + t(20, 25, "$", "g b") + t(36, 25, command, "b") + t(780, 25, "click to run", "d", 'text-anchor="end"'), command)
+    h = 28 + len(lines) * 24
+    card(f"out-{key}", 800, h, box(1, 1, 798, h - 2, "#070d0f", "#1f3a36") + "".join(t(20, 31 + i * 24, x) for i, x in enumerate(lines)), " ".join(lines))
+    return (f'<details>\n<summary><picture><img src="./assets/cmd-{key}.svg" width="90%" alt="{command}"/></picture></summary>\n'
+            f'<p><picture><img src="./assets/out-{key}.svg" width="95%" alt="{html.escape(" ".join(lines))}"/></picture>{after}</p>\n</details>')
 
 def build(u):
     repos = u["repositories"]["nodes"]
@@ -110,11 +108,12 @@ def build(u):
             ("location", u["location"] or "UAE"), ("stack", " · ".join(n for n, _ in top)),
             ("repos", f"{u['repositories']['totalCount']} public · ★ {stars} stars"),
             ("social", f"{u['followers']['totalCount']} followers"),
-            ("year", f"{cal['totalContributions']} contributions"), ("streak", f"{cur} days · best {best}")]
+            ("year", f"{cal['totalContributions']} contributions"), ("streak", f"{cur} days · best {best}"),
+            ("edu", "B.Tech CSE, 2026"), ("shipped", "error-normalizer on PyPI")]
     for i, (k, v) in enumerate(rows):
-        y = 110 + i * 21
-        b += f'<g class="in" style="animation-delay:{0.3+i*0.25}s">' + t(308, y, k, "g b") + t(390, y, ": " + v) + '</g>'
-    b += "".join(f'<rect x="{308+i*22}" y="280" width="18" height="12" fill="{c}"/>' for i, c in enumerate(["#1f2d30","#f87171","#34d399","#fbbf24","#60a5fa","#f472b6","#38bdf8","#e2e8f0"]))
+        y = 106 + i * 19.5
+        b += f'<g class="in" style="animation-delay:{0.3+i*0.25}s">' + t(308, y, k, "g b") + t(380, y, v) + '</g>'
+    b += "".join(f'<rect x="{308+i*22}" y="290" width="18" height="12" fill="{c}"/>' for i, c in enumerate(["#1f2d30","#f87171","#34d399","#fbbf24","#60a5fa","#f472b6","#38bdf8","#e2e8f0"]))
     b += box(14, 316, 62, 20, "#34d399", "#34d399", 2) + t(21, 331, "NORMAL", "b", 'style="fill:#04110c"') + t(88, 331, "0:profile*  1:repos  2:activity") + t(836, 331, "synced " + now, "d", 'text-anchor="end"')
     svg("terminal", 350, b + scan(850, 350), "Insaf Finser, software engineer, open to work")
 
@@ -125,12 +124,12 @@ def build(u):
     shown = [p for p in PROJECTS if p[0] in by_name]
     for i, (name, color, about, stack, _) in enumerate(shown):
         r = by_name[name]
-        b = box(0, 0, 420, 160) + f'<rect width="420" height="3" rx="1" fill="{color}"/><circle cx="16" cy="20" r="4" fill="{color}"/>' + t(28, 25, f"[{i+1}] {name}", "b")
-        b += '<path d="M0 38H420M14 128H406" stroke="#1f3a36"/>'
+        b = box(0, 0, 420, 138) + f'<rect width="420" height="3" rx="1" fill="{color}"/><circle cx="16" cy="20" r="4" fill="{color}"/>' + t(28, 25, f"[{i+1}] {name}", "b")
+        b += '<path d="M0 38H420M14 110H406" stroke="#1f3a36"/>'
         for j, line in enumerate(textwrap.wrap(about, 50)[:3]):
             b += t(16, 62 + j * 19, ("> " if j == 0 else "  ") + line)
-        b += t(16, 119, stack, "c") + t(16, 147, f"★ {r['stargazerCount']}  ·  pushed {r['pushedAt'][:10]}", "d") + t(406, 147, "open →", "g", 'text-anchor="end"')
-        svg(f"repo{i+1}", 160, b + scan(420, 160), name)
+        b += t(16, 101, stack, "c") + t(16, 128, f"★ {r['stargazerCount']}  ·  pushed {r['pushedAt'][:10]}", "d") + t(406, 128, "open →", "g", 'text-anchor="end"')
+        svg(f"repo{i+1}", 138, b + scan(420, 138), name)
 
     cells = []
     for x, w in enumerate(weeks[-53:]):
@@ -143,7 +142,7 @@ def build(u):
     def anim(attr, pairs, mode="discrete"):
         return (f'<animate attributeName="{attr}" values="{";".join(str(v) for _, v in pairs)}" '
                 f'keyTimes="{";".join(f"{k:.4f}" for k, _ in pairs)}" calcMode="{mode}" dur="{T}s" repeatCount="indefinite"/>')
-    b = box(0, 0, 850, 230, "#070d0f") + dots(18, 17) + t(70, 21, "[space shooter]  your commits are the targets", "d")
+    b = box(0, 0, 850, 204, "#070d0f") + dots(18, 17) + t(70, 21, "[space shooter]  your commits are the targets", "d")
     shots, path = "", [(0, "30 0")]
     hit = {(c[0], c[1]): 0.05 + 0.85 * i / n for i, c in enumerate(targets)}
     for x, y, c in cells:
@@ -154,15 +153,15 @@ def build(u):
     for i, (x, y, c) in enumerate(targets):
         k = hit[(x, y)]
         path += [(k - 0.012, f"{x+5} 0"), (k, f"{x+5} 0")]
-        shots += f'<rect x="{x+4}" y="{y+11}" width="3" height="{176-y}" fill="#fbbf24" opacity="0">{anim("opacity", [(0,0),(k-0.008,1),(k+0.004,0)])}</rect>'
+        shots += f'<rect x="{x+4}" y="{y+11}" width="3" height="{154-y}" fill="#fbbf24" opacity="0">{anim("opacity", [(0,0),(k-0.008,1),(k+0.004,0)])}</rect>'
         end = 0.05 + 0.85 * (i + 1) / n if i + 1 < n else 0.97
-        shots += f'<text x="820" y="216" text-anchor="end" class="g b" opacity="0">SCORE {sum(t_[2] for t_ in targets[:i+1])}{anim("opacity", [(0,0),(k,1),(end,0)])}</text>'
+        shots += f'<text x="820" y="190" text-anchor="end" class="g b" opacity="0">SCORE {sum(t_[2] for t_ in targets[:i+1])}{anim("opacity", [(0,0),(k,1),(end,0)])}</text>'
     path.append((1, "30 0"))
     b += shots + ('<g transform="translate(30 0)"><animateTransform attributeName="transform" type="translate" calcMode="linear" '
                   f'values="{";".join(v for _, v in path)}" keyTimes="{";".join(f"{k:.4f}" for k, _ in path)}" dur="{T}s" repeatCount="indefinite"/>'
-                  '<path d="M-12 190L0 172L12 190L0 184Z" fill="#34d399"/></g>')
-    b += t(30, 216, f"{cal['totalContributions']} contributions in the last year · streak {cur}d · best {best}d", "d")
-    svg("activity", 230, b + scan(850, 230), "Space shooter over the contribution graph")
+                  '<path d="M-12 168L0 150L12 168L0 162Z" fill="#34d399"/></g>')
+    b += t(30, 190, f"{cal['totalContributions']} contributions in the last year · streak {cur}d · best {best}d", "d")
+    svg("activity", 204, b + scan(850, 204), "Space shooter over the contribution graph")
 
     top = sorted(sizes.items(), key=lambda x: -x[1])[:5]
     b = box(0, 0, 850, 160, "#070d0f")
@@ -173,13 +172,25 @@ def build(u):
 
     cards = [f'<a href="{by_name[p[0]]["url"]}"><img src="./assets/repo{i+1}.svg" width="49%" alt="{p[0]}"/></a>' for i, p in enumerate(shown)]
     grid = "\n".join(" ".join(cards[i:i+2]) for i in range(0, len(cards), 2))
-    more = "\n".join(f'<details>\n<summary><code>$ cat {p[0]}.md</code></summary>\n<p>{p[4]}<br/><a href="{by_name[p[0]]["url"]}">view source →</a></p>\n</details>' for p in shown)
+    more = "\n".join(drawer(f"p{i+1}", f"cat {p[0]}.md", p[1], textwrap.wrap(p[4], 80) + ["stack: " + p[3]],
+                            f'<br/><a href="{by_name[p[0]]["url"]}">{button(f"src{i+1}", "view source", p[1])}</a>') for i, p in enumerate(shown))
+    extras = "\n".join([
+        drawer("obsessions", "cat obsessions.txt", "#f472b6", ["AI-powered applications", "Flutter apps", "Cybersecurity and encryption", "Web development"]),
+        drawer("stack", "ls ./stack", "#38bdf8", ["languages/   Python  TypeScript  JavaScript  Dart", "web/         React  Next.js  NestJS  Node.js  FastAPI", "mobile/      Flutter",
+                                             "data/        PostgreSQL  MongoDB  Firebase", "tools/       Git  Figma"]),
+        drawer("waka", "wakatime --stats", "#fbbf24", ["coding time by language:"],
+               '<br/><img src="https://wakatime.com/share/@Insaffinser/d374281d-3e01-4424-90cd-2c84ad983340.svg" width="95%" alt="WakaTime stats"/>'),
+    ])
+    links = " ".join(f'<a href="{url}">{button("btn-" + label, label, color)}</a>' for label, url, color in [
+        ("portfolio", "https://insaffinser.vercel.app", "#34d399"), ("linkedin", "https://www.linkedin.com/in/insaf-finser", "#38bdf8"),
+        ("email", "mailto:insaffinser@gmail.com", "#fbbf24"), ("instagram", "https://www.instagram.com/__insaffinser_/", "#f472b6"),
+        ("all repos", f"https://github.com/{USER}?tab=repositories", "#a78bfa")])
     img = lambda n: f'<img src="./assets/{n}.svg" width="100%" alt="{n}"/>'
     return f"""<div align="center">
 
 {img("terminal")}
 
-[`■ portfolio`](https://insaffinser.vercel.app) &nbsp; [`■ linkedin`](https://www.linkedin.com/in/insaf-finser) &nbsp; [`■ email`](mailto:insaffinser@gmail.com) &nbsp; [`■ instagram`](https://www.instagram.com/__insaffinser_/) &nbsp; [`■ all repositories`](https://github.com/{USER}?tab=repositories)
+{links}
 
 {img("h1")}
 {grid}
@@ -192,7 +203,9 @@ def build(u):
 {img("h3")}
 {img("languages")}
 
-{EXTRAS}
+{extras}
+
+<img src="https://komarev.com/ghpvc/?username=Insaf-Finser&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views"/>
 
 </div>
 """
